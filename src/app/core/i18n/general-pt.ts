@@ -1,0 +1,45 @@
+export const generalPt = {
+  period: 'Período',
+  gestao: 'GESTÃO',
+
+  eventos: {
+    titulo: 'Gerenciamento de Eventos',
+    descricao: 'Consulte e gerencie seus eventos cadastrados.',
+    nome: 'Nome do evento',
+    categoria: 'Categoria',
+    data: 'Data do evento',
+    status: 'Status',
+    salvar: 'Salvar evento',
+    lista: 'Lista de eventos',
+    indicadores: {
+      total: 'Total de eventos',
+      ativos: 'Eventos ativos',
+      finalizados: 'Finalizados',
+    },
+    filtros: {
+      titulo: 'Filtrar por categoria',
+      tecnologia: 'Tecnologia',
+      cultura: 'Cultura',
+      negocios: 'Negócios',
+    },
+    tabela: {
+      codigo: 'Código',
+      nome: 'Nome do evento',
+      categoria: 'Categoria',
+      data: 'Data',
+      status: 'Status',
+      visualizar: 'Visualizar',
+      editar: 'Editar',
+      excluir: 'Excluir',
+      cadastrados: 'Eventos cadastrados no sistema',
+    },
+    modal: {
+      titulo: 'Detalhes do evento',
+      codigo: 'Código:',
+      nome: 'Nome:',
+      categoria: 'Categoria:',
+      data: 'Data:',
+      status: 'Status:',
+    },
+  },
+};

@@ -1,0 +1,26 @@
+{
+  "eventos": [
+    {
+      "id": "1",
+      "nome": "Workshop Angular 21",
+      "categoria": "Tecnologia",
+      "data": "2026-12-10",
+      "status": "Ativo"
+    },
+    {
+      "id": "2",
+      "nome": "Encontro de Desenvolvedores",
+      "categoria": "Tecnologia",
+      "data": "2026-12-15",
+      "status": "Ativo"
+    },
+    {
+      "id": "3",
+      "nome": "Feira Cultural",
+      "categoria": "Cultura",
+      "data": "2026-11-20",
+      "status": "Finalizado"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

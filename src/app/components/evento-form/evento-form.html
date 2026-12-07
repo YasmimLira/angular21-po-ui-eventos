@@ -1,0 +1,52 @@
+<section class="formulario-container">
+  <div class="formulario-cabecalho">
+    <div>
+      <h2>Dados do evento</h2>
+      <p>Preencha as informações para cadastrar um evento.</p>
+    </div>
+  </div>
+
+  <form [formGroup]="formulario" (ngSubmit)="salvar()">
+    <div class="po-row">
+      <po-input
+        class="po-md-12"
+        p-label="Nome do evento"
+        p-placeholder="Ex.: Workshop Angular"
+        formControlName="nome"
+        p-required
+      ></po-input>
+
+      <po-select
+        class="po-md-6"
+        p-label="Categoria"
+        [p-options]="categorias"
+        formControlName="categoria"
+        p-required
+      ></po-select>
+
+      <po-datepicker
+        class="po-md-6"
+        p-label="Data do evento"
+        formControlName="data"
+        p-required
+      ></po-datepicker>
+
+      <po-select
+        class="po-md-6"
+        p-label="Status"
+        [p-options]="statusOptions"
+        formControlName="status"
+        p-required
+      ></po-select>
+    </div>
+
+    <div class="formulario-acoes">
+      <po-button
+        p-label="Salvar evento"
+        p-icon="an an-check"
+        p-kind="primary"
+        (p-click)="salvar()"
+      ></po-button>
+    </div>
+  </form>
+</section>

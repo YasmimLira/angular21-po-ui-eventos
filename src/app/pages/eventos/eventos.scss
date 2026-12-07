@@ -1,0 +1,138 @@
+
+:host {
+  display: block;
+}
+
+.pagina-eventos {
+  min-height: 100vh;
+  padding: 36px;
+  background: #f5f6fa;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+
+  h1 {
+    margin: 8px 0;
+    color: #25283a;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  p {
+    margin: 0;
+    color: #737789;
+    font-size: 14px;
+  }
+
+  .subtitulo {
+    color: #5265a8;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+  }
+}
+
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.conteudo-tabela {
+  padding: 26px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(30, 45, 90, 0.03);
+}
+
+.titulo-tabela {
+  margin-bottom: 20px;
+
+  h2 {
+    margin: 0 0 7px;
+    color: #25283a;
+    font-size: 19px;
+    font-weight: 650;
+  }
+
+  span {
+    color: #737789;
+    font-size: 13px;
+  }
+}
+
+.filtros {
+  margin-bottom: 20px;
+  padding: 16px 18px;
+  background: #f8f9fc;
+  border: 1px solid #e8eaf0;
+  border-radius: 10px;
+}
+
+.detalhes-evento {
+  padding: 8px 0;
+
+  p {
+    margin: 0;
+    padding: 12px 0;
+    color: #555b70;
+    border-bottom: 1px solid #edf0f5;
+    font-size: 14px;
+
+    &:last-child {
+      border-bottom: none;
+    }
+
+    strong {
+      display: inline-block;
+      min-width: 90px;
+      color: #303c70;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .pagina-eventos {
+    padding: 24px;
+  }
+
+  .indicadores {
+    gap: 14px;
+  }
+
+  .card-indicador {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 700px) {
+  .pagina-eventos {
+    padding: 18px;
+  }
+
+  .cabecalho {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+
+    h1 {
+      font-size: 23px;
+    }
+  }
+
+  .indicadores {
+    grid-template-columns: 1fr;
+  }
+
+  .conteudo-tabela {
+    padding: 18px;
+    overflow-x: auto;
+  }
+}

@@ -1,0 +1,80 @@
+<div class="pagina-eventos">
+  <header class="cabecalho">
+    <div>
+      <span class="subtitulo">{{ literals.general.gestao }}</span>
+      <h1>{{ literals.general.eventos.titulo }}</h1>
+      <p>{{ literals.general.eventos.descricao }}</p>
+    </div>
+  </header>
+
+  <app-evento-form
+    [eventoParaEditar]="eventoParaEditar"
+    (eventoSalvo)="aoSalvarEvento()"
+  ></app-evento-form>
+
+  <section class="indicadores">
+    <app-card-indicador
+      [titulo]="literals.general.eventos.indicadores.total"
+      [valor]="eventos.length"
+    ></app-card-indicador>
+
+    <app-card-indicador
+      [titulo]="literals.general.eventos.indicadores.ativos"
+      [valor]="contarAtivos()"
+    ></app-card-indicador>
+
+    <app-card-indicador
+      [titulo]="literals.general.eventos.indicadores.finalizados"
+      [valor]="contarFinalizados()"
+    ></app-card-indicador>
+  </section>
+
+  <section class="filtros">
+    <po-checkbox-group
+      name="filtroCategorias"
+      [p-label]="literals.general.eventos.filtros.titulo"
+      [p-options]="categoriasOptions"
+      [ngModel]="categoriasSelecionadas"
+      (ngModelChange)="filtrarEventos($event)"
+    ></po-checkbox-group>
+  </section>
+
+  <section class="conteudo-tabela">
+    <div class="titulo-tabela">
+      <h2>{{ literals.general.eventos.lista }}</h2>
+      <span>{{ literals.general.eventos.tabela.cadastrados }}</span>
+    </div>
+
+    <po-table [p-columns]="colunas" [p-items]="eventosFiltrados" [p-actions]="acoes"> </po-table>
+  </section>
+  <po-modal #modal [p-title]="literals.general.eventos.modal.titulo" p-size="md">
+    @if (eventoSelecionado) {
+      <div class="detalhes-evento">
+        <p>
+          <strong>{{ literals.general.eventos.modal.codigo }}</strong>
+          {{ eventoSelecionado.id }}
+        </p>
+
+        <p>
+          <strong>{{ literals.general.eventos.modal.nome }}</strong>
+          {{ eventoSelecionado.nome }}
+        </p>
+
+        <p>
+          <strong>{{ literals.general.eventos.modal.categoria }}</strong>
+          {{ eventoSelecionado.categoria }}
+        </p>
+
+        <p>
+          <strong>Data:</strong>
+          {{ eventoSelecionado.data }}
+        </p>
+
+        <p>
+          <strong>Status:</strong>
+          {{ eventoSelecionado.status }}
+        </p>
+      </div>
+    }
+  </po-modal>
+</div>

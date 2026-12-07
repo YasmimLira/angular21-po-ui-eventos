@@ -1,0 +1,47 @@
+
+.formulario-container {
+  margin: 24px 0;
+  padding: 28px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(30, 45, 90, 0.03);
+}
+
+.formulario-cabecalho {
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #edf0f5;
+
+  h2 {
+    margin: 0 0 7px;
+    color: #25283a;
+    font-size: 20px;
+    font-weight: 650;
+  }
+
+  p {
+    margin: 0;
+    color: #737789;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+
+.formulario-acoes {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #edf0f5;
+}
+
+@media (max-width: 700px) {
+  .formulario-container {
+    padding: 18px;
+  }
+
+  .formulario-acoes {
+    justify-content: stretch;
+  }
+}
